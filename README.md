@@ -16,7 +16,7 @@ Learn web application security and ethical web penetration testing while continu
 ### Week 1 — HTTP and Browser Fundamentals
 - [x] Understand HTTP requests and responses.
 - [x] Learn GET, POST, PUT, PATCH, and DELETE.
-- [ ] Understand headers, status codes, cookies, and sessions.
+- [x] Understand headers, status codes, cookies, and sessions.
 - [x] Inspect API requests using Chrome DevTools.
 - [x] Identify requests sent from React to Spring Boot.
 
